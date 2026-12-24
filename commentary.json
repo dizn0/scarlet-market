@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-22",
-  "headline_en": "Test file, not a real post",
+  "date": "2026-12-24",
+  "headline_en": "New crate, day two: Dark Seraphim climbs while the other rares slip",
   "bullets_en": [
-    "This checks that the bot can read this file.",
-    "The date is old, so it is never posted.",
-    "The first real one replaces it."
+    "Pulled a new-crate rare? Dark Seraphim (+6%) is tracking White Seal Pillow, now +62% from launch. Blizzard Stick and Seraphim Cape (−5%, −8%) look like the Christmas rares that lost half: sell those.",
+    "Shopping for a big cosmetic? Wait. Luxury NX is −5% this week (mid −9%, cheap −6%), 9% under its highs; the 5-slot coupon is +1%.",
+    "Holding Earring Crit. Damage 60%? +89% this week, no public reason found, possibly a rumor. Fluffy Slippers lost its rumor spike in five days. Sell now."
   ],
-  "headline_ko": "테스트 파일이에요, 실제 글이 아니에요",
+  "headline_ko": "새 상자 이틀째: Dark Seraphim만 오르고 나머지 레어는 벌써 빠지고 있어요",
   "bullets_ko": [
-    "봇이 이 파일을 읽을 수 있는지 확인해요.",
-    "날짜가 지나서 올라가지 않아요.",
-    "첫 실제 글이 이 파일을 대신해요."
+    "새 상자에서 레어 뽑으셨나요? Dark Seraphim (+6%) 흐름은 출시가보다 +62% 오른 White Seal Pillow 쪽에 가까워요. Blizzard Stick (−5%), Seraphim Cape (−8%) 쪽은 반토막 났던 크리스마스 레어랑 닮았고요. 이 둘은 지금 파는 게 좋아요.",
+    "비싼 코디템 보고 계세요? 조금 기다려 보세요. 고가 NX는 일주일 새 −5% (중가 −9%, 저가 −6%), 최근 고점보다 9% 낮은데 5-slot 쿠폰은 +1%예요.",
+    "Earring Crit. Damage 60% 들고 계세요? 이번 주에만 +89% 올랐는데 공개된 이유는 못 찾았어요. 루머일 수도 있어요. Fluffy Slippers도 루머로 뛰었다가 5일 만에 다 내려왔으니, 오를 때 파는 걸 추천해요."
   ]
 }
