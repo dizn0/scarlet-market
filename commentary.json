@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-22",
+  "headline_en": "Test file, not a real post",
+  "bullets_en": [
+    "This checks that the bot can read this file.",
+    "The date is old, so it is never posted.",
+    "The first real one replaces it."
+  ],
+  "headline_ko": "테스트 파일이에요, 실제 글이 아니에요",
+  "bullets_ko": [
+    "봇이 이 파일을 읽을 수 있는지 확인해요.",
+    "날짜가 지나서 올라가지 않아요.",
+    "첫 실제 글이 이 파일을 대신해요."
+  ]
+}
